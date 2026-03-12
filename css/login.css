@@ -1,0 +1,140 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.login-card {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 40px 30px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.login-card:hover {
+    transform: translateY(-5px);
+}
+
+.logo-container {
+    background: #fff;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.logo {
+    width: 60px;
+}
+
+.title {
+    text-align: center;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 30px;
+}
+
+/* --- Input Group Styling Update --- */
+.input-group-text {
+    background: transparent;
+    border-color: #ced4da;
+    color: #004e92;
+}
+
+/* Ikon Kiri */
+.input-group-text:first-child {
+    border-right: none;
+    border-radius: 10px 0 0 10px;
+}
+
+/* Input Tengah */
+.form-control {
+    border-left: none;
+    border-right: none; /* Hilangkan border kanan agar menyatu dengan ikon mata */
+    border-radius: 0; 
+    padding: 12px;
+    font-size: 0.95rem;
+}
+
+.form-control:focus {
+    box-shadow: none;
+    border-color: #ced4da;
+}
+
+/* Tombol Mata (Kanan) */
+.toggle-password {
+    border-left: none;
+    border-radius: 0 10px 10px 0;
+    cursor: pointer;
+    background: white; /* Pastikan background putih agar menimpa garis */
+}
+
+.input-group:focus-within .input-group-text,
+.input-group:focus-within .form-control {
+    border-color: #004e92;
+    color: #004e92;
+}
+
+.btn-primary {
+    background: linear-gradient(to right, #004e92, #000428);
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(to right, #000428, #004e92);
+    box-shadow: 0 5px 15px rgba(0, 78, 146, 0.4);
+}
+
+.alert {
+    border-radius: 10px;
+    font-size: 0.9rem;
+}
+
+.footer-text {
+    text-align: center;
+    font-size: 0.8rem;
+    margin-top: 25px;
+    color: #888;
+}
+
+.form-check-input:checked {
+    background-color: #004e92;
+    border-color: #004e92;
+}
+.form-check-label {
+    font-size: 0.9rem;
+    color: #555;
+    cursor: pointer;
+}
+
+@media (max-width: 576px) {
+    .login-card {
+        padding: 30px 20px;
+    }
+    .title {
+        font-size: 1.5rem;
+    }
+}

@@ -1,0 +1,36 @@
+/* Mengubah Background Body */
+body {
+    background: linear-gradient(135deg, #11998e, #38ef7d) !important;
+}
+
+/* Mengubah Warna Ikon Input */
+.input-group-text {
+    color: #11998e !important;
+}
+
+/* Mengubah Warna Border dan Ikon saat Input Fokus */
+.input-group:focus-within .input-group-text,
+.input-group:focus-within .form-control {
+    border-color: #11998e !important;
+    color: #11998e !important;
+}
+
+/* Mengubah Warna Tombol Login */
+.btn-primary {
+    background: linear-gradient(to right, #11998e, #38ef7d) !important;
+}
+
+/* Mengubah Warna Tombol Login saat di-hover */
+.btn-primary:hover {
+    background: linear-gradient(to right, #38ef7d, #11998e) !important;
+    box-shadow: 0 5px 15px rgba(56, 239, 125, 0.4) !important;
+}
+
+/* Modifikasi border NISN agar radius kanannya melengkung karena tidak ada tombol mata */
+input[name="nisn"] { 
+    border-right: 1px solid #ced4da !important; 
+    border-radius: 0 10px 10px 0 !important; 
+}
+.input-group:focus-within input[name="nisn"] {
+    border-right-color: #11998e !important;
+}
